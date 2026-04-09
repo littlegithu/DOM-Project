@@ -1,5 +1,5 @@
 const bookStoreTitle = document.getElementById("header");
-bookStoreTitle.textContent = bookStore.name;
+bookStoreTitle.textContent = "Flatbooks Technical Books";
 
 const bookList = document.getElementById("book-list");
 
@@ -11,7 +11,7 @@ bookStore.books.forEach(book => {
 
   bookTitle.textContent = book.title;
   bookAuthor.textContent = book.author;
-  bookImage.src = book.image;
+  bookImage.src = book.imageUrl;
 
   bookContainer.appendChild(bookTitle);
   bookContainer.appendChild(bookAuthor);
